@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101112">
+  <meta name="description" content="Нууцын эзэн — Монгол хэл дээрх уншлагын өргөө.">
+  <title>Нууцын эзэн — Монгол уншлагын өргөө</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="module" src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Үндсэн хэсэг рүү очих</a>
+
+  <header class="site-header">
+    <a class="brand" href="#home" data-page="home" aria-label="Нүүр хуудас">
+      <span class="brand-mark" aria-hidden="true">М</span>
+      <span class="brand-copy">
+        <strong>НУУЦЫН ЭЗЭН</strong>
+        <small>МОНГОЛ УНШЛАГЫН ӨРГӨӨ</small>
+      </span>
+    </a>
+
+    <button class="mobile-menu-button" id="mobile-menu-button" aria-label="Цэс нээх" aria-expanded="false" aria-controls="primary-nav">ЦЭС</button>
+
+    <nav class="primary-nav" id="primary-nav" aria-label="Үндсэн цэс">
+      <button class="nav-link is-active" data-page="home">Нүүр</button>
+      <button class="nav-link" data-page="library">Бүлгүүд</button>
+      <button class="nav-link" data-page="community">Уншигчид</button>
+      <button class="nav-link" data-page="about">Төслийн тухай</button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- НҮҮР -->
+    <section class="page is-active" id="page-home" aria-labelledby="home-title">
+      <div class="hero page-width">
+        <div class="hero-copy">
+          <p class="eyebrow">МОНГОЛ ХЭЛ ДЭЭРХ УНШЛАГЫН ТӨСӨЛ</p>
+          <h1 id="home-title">Ертөнцийн<br><em>нууцад</em> тавтай морил.</h1>
+          <p class="hero-description">Нууц, ид шид, хувь тавилан огтлолцох ертөнцөд тавтай морил. Тайван орчинд, өөрийн хэмнэлээр уншаарай.</p>
+          <div class="button-row">
+            <button class="button button-primary" data-page="library">Уншиж эхлэх <span aria-hidden="true">→</span></button>
+            <button class="button button-secondary" data-page="about">Төслийн тухай</button>
+          </div>
+          <p class="hero-note">Орчуулга, засвар, бүлгийн нийтлэлийг төслийн эзэмшигч хариуцна.</p>
+        </div>
+
+        <div class="hero-emblem" aria-hidden="true">
+          <div class="emblem-ring emblem-ring-outer"></div>
+          <div class="emblem-ring emblem-ring-inner"></div>
+          <div class="emblem-core"><span>0</span></div>
+          <span class="emblem-caption">ШУТ · 0</span>
+        </div>
+      </div>
+
+      <section class="home-lower page-width" aria-labelledby="latest-heading">
+        <div class="home-lower-copy">
+          <p class="eyebrow">УНШЛАГЫН САН</p>
+          <h2 id="latest-heading">Түүх эндээс эхэлнэ.</h2>
+          <p class="muted">Нийтлэгдсэн бүлгүүдийг эндээс сонгон уншаарай.</p>
+        </div>
+        <div class="latest-card">
+          <p class="card-kicker">СҮҮЛД НЭМЭГДСЭН БҮЛЭГ</p>
+          <h3 id="latest-title">Бүлгийн мэдээлэл ачаалж байна…</h3>
+          <p id="latest-description" class="muted">Түр хүлээнэ үү.</p>
+          <div class="latest-actions"><button class="text-link" id="latest-open" disabled>Бүлэг унших →</button><button class="text-link" id="continue-reading" hidden>Сүүлд уншсанаа үргэлжлүүлэх ↗</button></div>
+        </div>
+      </section>
+
+      <section class="quote-section page-width">
+        <p class="eyebrow">УНШИХ ОРОН ЗАЙ</p>
+        <p class="quote-text">Тайван уншаарай. Түүх бүлэг бүрээр үргэлжилнэ.</p>
+      </section>
+    </section>
+
+    <!-- НОМЫН САН -->
+    <section class="page page-width" id="page-library" aria-labelledby="library-title" hidden>
+      <header class="page-heading">
+        <p class="eyebrow">ОРЧУУЛГЫН САН</p>
+        <h1 id="library-title">Бүлгүүд</h1>
+        <p class="muted">Зөвхөн нийтлэгдсэн бүлгүүд энд харагдана. Бүлэг бүрийг төслийн эзэмшигч бэлтгэж, нийтэлнэ.</p>
+      </header>
+
+      <div class="library-toolbar">
+        <label class="search-field">
+          <span class="visually-hidden">Бүлэг хайх</span>
+          <input id="chapter-search" type="search" placeholder="Бүлгийн нэр эсвэл дугаараар хайх…" autocomplete="off">
+        </label>
+        <label class="filter-field">
+          <span class="visually-hidden">Ботиор шүүх</span>
+          <select id="volume-filter">
+            <option value="all">Бүх боть</option>
+          </select>
+        </label>
+        <label class="saved-filter"><input id="saved-only" type="checkbox"> Хадгалсан бүлэг</label>
+      </div>
+
+      <div class="list-meta"><span id="chapter-count">0 бүлэг</span><span>МОНГОЛ ОРЧУУЛГА</span></div>
+      <div class="chapter-list" id="chapter-list" aria-live="polite">
+        <p class="loading-message">Бүлгүүдийг ачаалж байна…</p>
+      </div>
+    </section>
+
+    <!-- УНШИГЧ -->
+    <section class="page" id="page-reader" aria-labelledby="reader-title" hidden>
+      <div class="reader-toolbar">
+        <button class="text-link" data-page="library">← Бүлгүүд рүү буцах</button>
+        <div class="reader-tools" aria-label="Унших тохиргоо">
+          <button class="tool-button" id="font-smaller" aria-label="Үсгийн хэмжээг багасгах" title="Үсэг багасгах">А−</button>
+          <button class="tool-button" id="font-larger" aria-label="Үсгийн хэмжээг томруулах" title="Үсэг томруулах">А+</button>
+          <button class="tool-button" id="width-toggle" aria-label="Унших өргөнийг өөрчлөх" title="Өргөн өөрчлөх">↔</button>
+          <button class="tool-button" id="bookmark-toggle" aria-label="Бүлгийг хадгалах" title="Хадгалсан бүлэгт нэмэх">☆</button>
+        </div>
+      </div>
+
+      <article class="reader-shell">
+        <header class="chapter-header">
+          <p class="eyebrow" id="reader-volume">I БОТЬ</p>
+          <h1 id="reader-title">Бүлгийн нэр</h1>
+          <p class="chapter-subtitle" id="reader-number">001-р бүлэг</p>
+        </header>
+        <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
+        <div class="reader-content" id="reader-content" tabindex="-1">
+          <p class="loading-message">Бүлгийг ачаалж байна…</p>
+        </div>
+        <div class="reader-footer">
+          <button class="button button-secondary" id="previous-chapter" disabled>← Өмнөх бүлэг</button>
+          <span id="reader-save-status" class="save-status" aria-live="polite">Унших явц автоматаар хадгалагдана</span>
+          <button class="button button-primary" id="next-chapter" disabled>Дараагийн бүлэг →</button>
+        </div>
+        <section class="comments-panel" id="chapter-comments" aria-labelledby="comments-title">
+          <p class="eyebrow">УНШИГЧДЫН ХЭСЭГ</p>
+          <h2 id="comments-title">Сэтгэгдэл</h2>
+          <p class="muted">Сэтгэгдлийн системийг GitHub Discussions-той холбосны дараа энд идэвхжинэ.</p>
+          <div id="comments-content" class="integration-placeholder">Одоогоор сэтгэгдлийн үйлчилгээ тохируулаагүй байна.</div>
+        </section>
+      </article>
+    </section>
+
+    <!-- ОЛОН НИЙТ -->
+    <section class="page page-width" id="page-community" aria-labelledby="community-title" hidden>
+      <header class="page-heading">
+        <p class="eyebrow">УНШИГЧДЫН ОРОН ЗАЙ</p>
+        <h1 id="community-title">Уншигчид</h1>
+        <p class="muted">Зохиолын тухай ярилцаж, бүтээлээ хуваалцаж, бусад уншигчидтай танилцаарай.</p>
+      </header>
+      <div class="community-grid">
+        <article class="community-card">
+          <span class="community-icon" aria-hidden="true">✧</span>
+          <h2>Фанартын булан</h2>
+          <p>Өөрийн зурсан зураг, бүтээлээ хуваалцаарай. Бусдын бүтээлийг нийтлэхдээ зураачийн нэр, эх сурвалжийг заавал дурдана уу.</p>
+          <a class="button button-secondary" id="fanart-link" href="#community-setup">Фанарт илгээх ↗</a>
+        </article>
+        <article class="community-card">
+          <span class="community-icon" aria-hidden="true">☷</span>
+          <h2>Хэлэлцүүлэг</h2>
+          <p>Онол, дүрүүд, дуртай хэсгүүдийнхээ талаар ярилцаж, бусад уншигчдын бодлыг сонсоорой. Спойлерыг урьдчилан анхааруулна уу.</p>
+          <a class="button button-secondary" id="discussion-link" href="#community-setup">Хэлэлцүүлэгт орох ↗</a>
+        </article>
+      </div>
+      <div class="community-note" id="community-setup">
+        <p class="eyebrow">ТОХИРУУЛГА</p>
+        <h2>Олон нийтийн хэсгийг холбох</h2>
+        <p class="muted">Энэ сайт өөрөө хэрэглэгчийн зураг, сэтгэгдлийг хадгалах сервергүй. Нийтийн оролцоог GitHub Discussions, харин хуудасны доорх сэтгэгдлийг Giscus-ээр ажиллуулж болно. Холболтын хаягийг <code>assets/js/config.js</code> файлд оруулна.</p>
+      </div>
+    </section>
+
+    <!-- ТӨСЛИЙН ТУХАЙ -->
+    <section class="page page-width" id="page-about" aria-labelledby="about-title" hidden>
+      <header class="page-heading">
+        <p class="eyebrow">ТӨСЛИЙН ТУХАЙ</p>
+        <h1 id="about-title">Нэг түүх.<br><em>Нэг уншлагын өргөө.</em></h1>
+      </header>
+      <div class="about-copy">
+        <h2>Зорилго</h2>
+        <p>Энэ бол <i>Lord of the Mysteries</i> зохиолыг монгол хэлээр уншихад зориулсан бие даасан уншлагын төсөл. Гол зорилго нь энгийн, тухтай, саадгүй унших орчин бүрдүүлэх юм.</p>
+        <h2>Орчуулгын хариуцлага</h2>
+        <p>Орчуулга, нэр томьёоны сонголт, засвар, бүлгийн нийтлэлийг төслийн эзэмшигч хариуцна. Уншигчид орчуулгын эхийг шууд өөрчлөх, нийтлэх боломжгүй.</p>
+        <h2>Уншигчдын оролцоо</h2>
+        <p>Уншигчид фанарт, сэтгэгдэл, хэлэлцүүлгээр дамжуулан оролцож болно. Олон нийтийн оролцоо нь орчуулгын эхийг өөрчлөх, нийтлэх эрх олгохгүй.</p>
+        <h2>Эрхийн тухай</h2>
+        <p class="disclaimer">Энэ бол зохиогч болон эрх эзэмшигчтэй албан ёсны холбоогүй бие даасан фен төсөл. Зохиол, дүрүүд болон эх бүтээлийн эрх нь холбогдох эрх эзэмшигчдэд хамаарна. Вэбсайтын эх кодын лиценз нь зохиол болон орчуулгыг хамрахгүй. Орчуулгыг нийтэд түгээхээс өмнө шаардлагатай зөвшөөрлийг нягтална.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer page-width">
+    <div><strong>НУУЦЫН ЭЗЭН</strong><span>Монгол уншлагын өргөө</span></div>
+    <p>Бие даасан фен төсөл · <span id="current-year"></span></p>
+  </footer>
+</body>
+</html>
