@@ -56,5 +56,64 @@ export function createReader(chapters, navigate) {
     button.title = saved ? "Хадгалсан бүлгээс хасах" : "Хадгалсан бүлэгт нэмэх";
   }
 
+  function saveProgress() {
+    if (currentIndex < 0 || !chapters[currentIndex] || !$("page-reader").classList.contains("is-active")) return;
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    const percent = max > 0 ? Math.min(100, Math.max(0, Math.round(window.scrollY / max * 100))) : 0;
+    storage.setProgress(chapters[currentIndex].id, percent);
+    $("reader-save-status").textContent = "Унших явц хадгалагдлаа";
+    updateProgressBar(percent);
+  }
 
+  function updateProgressBar(value) {
+    if (value === undefined) {
+      const chapter = chapters[currentIndex];
+      value = chapter ? storage.getProgress(chapter.id) || 0 : 0;
+    }
+    $("reading-progress-bar").style.width = `${value}%`;
+  }
+
+  window.addEventListener("scroll", () => {
+    if (!$("page-reader").classList.contains("is-active")) return;
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(saveProgress, 180);
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    const live = max > 0 ? Math.min(100, Math.max(0, window.scrollY / max * 100)) : 0;
+    updateProgressBar(live);
+  }, { passive: true });
+
+  $("previous-chapter").addEventListener("click", () => {
+    if (currentIndex > 0) open(chapters[currentIndex - 1].id);
+  });
+  $("next-chapter").addEventListener("click", () => {
+    if (currentIndex < chapters.length - 1) open(chapters[currentIndex + 1].id);
+  });
+  $("bookmark-toggle").addEventListener("click", () => {
+    const chapter = chapters[currentIndex];
+    if (!chapter) return;
+    const saved = storage.toggleBookmark(chapter.id);
+    updateBookmarkButton(chapter.id);
+    $("reader-save-status").textContent = saved ? "Хадгалсан бүлэгт нэмлээ" : "Хадгалсан бүлгээс хаслаа";
+  });
+
+  let fontSize = Number(storage.getFontSize()) || 19;
+  function setFontSize(value) {
+    fontSize = Math.max(15, Math.min(28, value));
+    document.documentElement.style.setProperty("--reading-size", `${fontSize}px`);
+    storage.setFontSize(fontSize);
+  }
+  $("font-smaller").addEventListener("click", () => setFontSize(fontSize - 1));
+  $("font-larger").addEventListener("click", () => setFontSize(fontSize + 1));
+  setFontSize(fontSize);
+
+  let wide = storage.getWideReader() === true;
+  function applyWidth() {
+    document.documentElement.style.setProperty("--reading-width", wide ? "900px" : "720px");
+    $("width-toggle").classList.toggle("is-active", wide);
+    storage.setWideReader(wide);
+  }
+  $("width-toggle").addEventListener("click", () => { wide = !wide; applyWidth(); });
+  applyWidth();
+
+  return { open };
 }

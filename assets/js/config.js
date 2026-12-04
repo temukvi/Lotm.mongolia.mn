@@ -14,4 +14,14 @@ export const CONFIG = {
   // Ерөнхий хэлэлцүүлгийн URL.
   discussionsUrl: "",
 
-}
+  // Giscus тохируулах бол https://giscus.app дээрээс утгуудыг авна.
+  giscus: {
+    enabled: false,
+    repo: "USERNAME/REPOSITORY",
+    repoId: "",
+    category: "General",
+    categoryId: "",
+    mapping: "pathname",
+    language: "mn"
+  }
+};
