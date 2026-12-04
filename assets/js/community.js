@@ -40,7 +40,6 @@ export function mountComments(chapterId) {
     return;
   }
 
-  // Нэг хуудсанд Giscus-ийг дахин ачаалахдаа өмнөх iframe-г арилгана.
   container.replaceChildren();
   const script = document.createElement("script");
   script.src = "https://giscus.app/client.js";
