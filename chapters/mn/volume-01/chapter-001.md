@@ -1,19 +1,47 @@
-Irure ex consequat commodo ad proident in. Esse in culpa tempor irure mollit aute culpa adipisicing veniam minim eu velit eu nisi. Ut consequat ut ad aliquip. Proident est ex elit eiusmod. Adipisicing id sint Lorem commodo laboris id dolore minim. Est aliquip proident ipsum elit deserunt. Nulla excepteur tempor enim cupidatat ipsum aliquip dolor esse reprehenderit mollit incididunt incididunt.
+# Сэрэхүй
 
-Voluptate est irure eu laboris est proident ex sint amet cupidatat amet consequat pariatur. Minim ullamco amet cillum adipisicing. Officia amet et nulla aliqua fugiat consequat reprehenderit officia proident consequat elit do aliqua elit. In magna consequat commodo aliquip est dolor eiusmod magna voluptate. Duis et aliqua sint sit ex anim velit irure pariatur eu minim.
+Өвдөж байна!
 
-Labore amet sint consectetur culpa nisi ullamco exercitation in mollit consectetur ullamco eiusmod. Ut aliquip cupidatat sint quis culpa commodo. Ex occaecat sint sint sint ea sit exercitation dolor aute ex nulla qui. Velit ea sit duis mollit sunt. Quis dolore qui consequat qui sunt incididunt eu non non velit tempor sit.
+Аймаар өвдөж байна!
 
-Proident aute dolore sunt et aliquip non voluptate deserunt. Esse exercitation ut dolore officia magna aliquip eu in ad laboris. Excepteur consectetur veniam est eu cupidatat veniam cupidatat consequat. Ipsum velit excepteur mollit commodo ad ipsum proident magna. Adipisicing ex reprehenderit aute excepteur anim dolore ex. Voluptate ad officia ullamco laboris veniam minim aliqua et. Laborum dolore magna non exercitation.
+Толгой маш их өвдөж байна!
 
-Do enim officia amet reprehenderit excepteur anim. Enim duis voluptate laborum minim Lorem quis duis incididunt ut pariatur cillum enim velit ullamco. Eiusmod nulla exercitation ullamco incididunt. Eiusmod nulla irure aute do qui eu amet incididunt laborum sint ea. Cillum ex deserunt aliquip et velit aute. Voluptate ex ea reprehenderit officia duis occaecat reprehenderit Lorem officia magna cillum.
+Шивнээ чимээгээр дүүрэн зүүдний ертөнц гэнэт бутран сарнихад нойрсож байсан Зоу Минрүй толгой нь ер бусын хүчтэй лугшиж байгааг мэдэрлээ. Яг л хүнд модоор толгой руу нь хүчтэй цохисон мэт. Үгүй ээ, чамархай руу нь хурц зүйл зоогоод, дотор нь эргүүлж байгаа юм шиг өвдөнө.
 
-Mollit veniam qui dolor labore excepteur est do laboris sit commodo proident id. Cillum ea aute pariatur ad ex anim sunt. Dolor proident amet minim commodo. Esse dolor ad aliqua pariatur cupidatat commodo ullamco qui laboris elit.
+«Хийс…»
 
-Ipsum qui nisi cupidatat nulla ea. Ipsum anim et reprehenderit magna in laboris eiusmod incididunt reprehenderit dolor qui ea aliqua. Fugiat laboris dolore occaecat id duis irure minim exercitation cupidatat nisi enim ullamco do laboris. Voluptate exercitation do anim minim amet culpa tempor. Fugiat nostrud et sit ut.
+Мансуурсан мэт Зоу Минрүй хажуу тийшээ эргэх, толгойгоо дарах, өндийж суухыг хүссэн ч гар, хөлөө огт хөдөлгөж чадсангүй. Бие нь өөрийнх нь мэдлээс гарчихсан мэт байв.
 
-Eiusmod aliqua duis sunt adipisicing nostrud deserunt non occaecat reprehenderit elit cupidatat id. Mollit eiusmod do commodo et. Pariatur ex cillum consequat est eiusmod qui cupidatat ipsum irure anim aliqua do reprehenderit minim. Irure laboris in dolore tempor non mollit elit veniam do qui dolor voluptate consequat. Consectetur nisi id proident cillum nulla excepteur exercitation ad qui magna velit.
+Тэр одоо ч бүрэн сэрээгүй, зүүдэндээ хэвээрээ байгаа бололтой… Түр хүлээ, магадгүй сэрчихсэн юм шиг санагдавч үнэндээ унтсаар ч байж болох юм…
 
-Irure nulla occaecat ipsum enim consectetur consequat ullamco cillum culpa. Sint aliquip ad reprehenderit veniam pariatur dolore anim non minim commodo nulla. Commodo adipisicing deserunt et anim. Fugiat Lorem cupidatat dolor velit aute nisi ut. Lorem eiusmod et sunt nisi cillum exercitation consectetur duis enim ullamco incididunt reprehenderit labore.
+Иймэрхүү зүйлтэй өмнө нь учирч байсан Зоу Минрүй бүх анхаарлаа төвлөрүүлж, харанхуй болон мансуурлын хүлээснээс мултран бүрэн сэрэхийг хичээлээ.
 
-Minim ut consectetur mollit do aliquip cupidatat labore reprehenderit incididunt labore esse minim sit. Dolor anim reprehenderit in et ex mollit velit. Exercitation ea excepteur aliqua est cupidatat exercitation consequat eu do consequat est est fugiat. Eiusmod cillum labore deserunt incididunt culpa tempor nostrud Lorem exercitation. Proident labore irure non ut cillum magna non excepteur Lorem officia elit. Cillum cillum commodo pariatur velit consectetur labore tempor anim eu. Amet laborum adipisicing esse aliquip deserunt et ex enim incididunt adipisicing voluptate magna.
+Гэвч нойр, сэрүүний завсарт хүсэл зориг нь утаа мэт хөвж, удирдахад ч, тогтоон барихад ч бэрх байв. Хэчнээн хичээсэн ч бодол нь өөрийн эрхгүй салаалан, элдэв сарнисан санаа толгойд нь орж ирсээр байлаа.
+
+Шөнө дунд гэнэт толгой яагаад өвддөг билээ?
+
+Тэгээд бүр ийм хүчтэй гэж үү!
+
+Тархинд цус харвасан юм биш биз?
+
+Ингээд залуугаараа үхчих юм биш байгаа даа?
+
+Сэр! Сэрээч!
+
+Хачин юм аа, өмнөх шигээ тийм ч их өвдөхөө больчихов уу? Гэхдээ тархийг минь мохоо хутгаар аажуухан зүсэж байгаа мэт л хэвээрээ…
+
+Одоо буцаад унтаж чадахгүй нь. Маргааш ажилдаа яаж явах билээ?
+
+Ажилдаа явах тухай юу бодоод байгаа юм бэ? Үнэхээр толгой өвдөж байвал чөлөө авах хэрэгтэй шүү дээ! Менежерийн үглэхээс айх хэрэггүй!
+
+Ингэж бодохоор нэг их муу ч юм биш юм шиг. Хэ, бүтэн хагас өдөр сул гарчихлаа!
+
+Өвдөлт ар араасаа үргэлжилж, Зоу Минрүйд хий хоосон мэт хүч хуримтлуулсаар байв. Эцэст нь тэр нүдээ огцом нээж, нойрмог мансуурсан байдлаасаа бүрэн саллаа.
+
+Эхлээд хараа нь бүрэлзэж байснаа удалгүй үл ялиг час улаан туяанд бүрхэгдэв. Нүдэнд нь туссан зүйлсийн дундаас Зоу Минрүй хамгийн түрүүнд өмнөө байх модны натурал өнгөтэй ширээг олж харлаа. Ширээний голд дэлгээтэй дэвтэр хэвтэнэ. Цаас нь барзгар, шаргал өнгөтэй бөгөөд дээр нь танихгүй үсгээр нэг өгүүлбэр бичжээ. Бэх нь өтгөн хар, нүдэнд содон тусна.
+
+Дэвтрийн зүүн талд, ширээний ирмэг дагуу долоо, найм орчим ном цэгцтэй давхарласан байв. Харин баруун талын хананд цайвар саарал хоолой, түүнд холбогдсон ханын гэрэл харагдана.
+
+Гэрэл нь барууны сонгодог хэв маягтай бөгөөд насанд хүрсэн хүний толгойн хагас орчим хэмжээтэй аж. Дотор талдаа тунгалаг шилтэй, гадуураа хар төмөр сараалжин бүрхүүлтэй.
+
+Унтарсан ханын гэрлийн доогуур, бага зэрэг ташуу байрлалд хар бэхний сав үл ялиг улаан туяанд умбан харагдана. Савны гадаргуу дээр товойлгон хийсэн мэт бүдэг сахиусан тэнгэрийн дүрс хөвнө.
